@@ -7,6 +7,8 @@ Spanfile reopens the review, shows the $400,000 difference and drafts a specific
 
 [**Open the interactive desk**](https://iltutishrak.github.io/spanfile/) · [Walk through three files](CASES.md) · [How it works](ARCHITECTURE.md) · [Reproduce the results](EVALUATION.md)
 
+[Watch the narrated demo · 1 min 38 sec](https://iltutishrak.github.io/spanfile/walkthrough.mp4) · [Download the step-by-step build guide](https://iltutishrak.github.io/spanfile/build-guide.pdf)
+
 ![The submission desk flags a $400,000 payroll gap and drafts a request for revised records.](preview.png)
 
 ## Try it in a minute
@@ -17,7 +19,8 @@ Open the demo or download the repository and double-click `index.html`. No accou
 2. Open the broker revision. Watch sign-off expire. Compare the new total with the two payroll rows. Read both agents’ evidence.
 3. Click **Receive revised records**. The forming crew now accounts for $800,000. Check the new version.
 4. On **Mesa Two Solar**, receive the records again. Everything matches, yet a specialist still needs to review the battery installation.
-5. Open **Model audit** and expand H01. Both agents quote real words. The specialist still assigns the wrong category.
+5. Open **Agent trace**. Remove one reader or substitute an unsupported excerpt. Watch the coordinator switch to review. These are simulations on a copy of the response.
+6. Open **Model audit** and expand H01. Both agents quote real words. The specialist still assigns the wrong category.
 
 ## Where this fits
 
